@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Ajouter Retard</title>
+    <style>
+        /* Dark semi-transparent overlay */
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: rgba(0, 0, 0, 0.6);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* Centered popup box */
+        .popup {
+            background-color: #fff;
+            padding: 30px 40px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+            text-align: center;
+            min-width: 300px;
+            animation: fadeIn 0.3s ease-out;
+        }
+
+        h2 {
+            margin-bottom: 25px;
+            color: #333;
+            font-size: 20px;
+        }
+
+        button {
+            background-color: #1976d2;
+            color: #fff;
+            border: none;
+            padding: 12px 25px;
+            margin: 8px;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+            button:hover {
+                background-color: #115293;
+                transform: translateY(-2px);
+                box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: scale(0.9);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="popup">
+        <h2>Choisissez le type de retard</h2>
+        <button onclick="sendChoice('Demi-Jour')">Demi-Jour</button>
+        <button onclick="sendChoice('Jour')">Jour</button>
+    </div>
+
+    <script>
+        function sendChoice(choice) {
+            window.chrome.webview.postMessage({ type: 'ADD_RETARD', retardType: choice });
+        }
+    </script>
+</body>
+</html>

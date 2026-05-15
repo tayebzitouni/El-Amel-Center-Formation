@@ -1,0 +1,104 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <_LastSelectedProfileId>C:\Users\genious pc\source\repos\El Amel Center Formation\El Amel Center Formation\Properties\PublishProfiles\FolderProfile.pubxml</_LastSelectedProfileId>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Update="Forms\AddDepense.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\AddFormation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\AddpaymentEvnement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\AddRetardForm .cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\AddSeance.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\AddStudent.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\AddSutdentPaiment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\AddTeacher.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\AddUtilisateur.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\AjouterDocument.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\DashboardForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\documents.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\FormationDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\FormationForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Paiements.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Parameters.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Status.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\StudentDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\StudentEnrolementInClass.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\StudentsWithoutFormation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\SutdentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\TeacherDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\TeacherForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\TeacherPayment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Time Table.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="user controls\documentdeFormation.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="user controls\Formation.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="user controls\FormtionInStudentDetails.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="user controls\studentretard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="user controls\SutdentEnrollmentIncourse.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
