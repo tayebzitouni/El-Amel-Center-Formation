@@ -6,7 +6,6 @@ using Application.Validators;
 using AutoMapper;
 using Core.Models;
 using El_Amel_Center_Formation.Forms;
-using El_Amel_Center_Formation.Helpers;
 using FluentValidation;
 using Infrastructure.data;
 using Infrastructure.Data;
@@ -77,7 +76,6 @@ namespace El_Amel_Center_Formation
 
 
                 ApplicationConfiguration.Initialize();
-                ResponsiveFormHelper.EnableForApplication();
                 Thread.CurrentThread.CurrentUICulture = new CultureInfo("ar");
 
                 System.Windows.Forms.Application.Run(new Login(
