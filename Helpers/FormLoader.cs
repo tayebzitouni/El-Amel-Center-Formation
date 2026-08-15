@@ -20,6 +20,7 @@ namespace El_Amel_Center_Formation.Helpers
 
             panel.Controls.Add(form);
             form.Show();
+            FluidLayoutHelper.Apply(form);
         }
 
         public static  async Task LoadStudentsAsync(IStudentService studentService, Guna2ComboBox guna2ComboBox1)
