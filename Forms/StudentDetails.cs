@@ -158,7 +158,7 @@ namespace El_Amel_Center_Formation.Forms
             }
 
 
-            _reports.GenerateChildBadgePdf(student, path,logoBytes);
+            IdentificationCardPdfGenerator.GenerateStudentCard(student, path, logoBytes);
             System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo
             {
                 FileName = path,

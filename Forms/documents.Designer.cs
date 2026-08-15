@@ -204,7 +204,7 @@
             guna2HtmlLabel11.Name = "guna2HtmlLabel11";
             guna2HtmlLabel11.Size = new Size(183, 27);
             guna2HtmlLabel11.TabIndex = 5;
-            guna2HtmlLabel11.Text = "Liste des enseignants";
+            guna2HtmlLabel11.Text = "Liste des employés";
             // 
             // guna2HtmlLabel10
             // 
@@ -215,7 +215,7 @@
             guna2HtmlLabel10.Name = "guna2HtmlLabel10";
             guna2HtmlLabel10.Size = new Size(271, 19);
             guna2HtmlLabel10.TabIndex = 6;
-            guna2HtmlLabel10.Text = "Générer un rapport pour tous les enseignants";
+            guna2HtmlLabel10.Text = "Générer un rapport pour tous les employés";
             // 
             // guna2Button5
             // 

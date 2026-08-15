@@ -221,7 +221,7 @@
             guna2HtmlLabel3.Name = "guna2HtmlLabel3";
             guna2HtmlLabel3.Size = new Size(66, 19);
             guna2HtmlLabel3.TabIndex = 137;
-            guna2HtmlLabel3.Text = "Enseignant";
+            guna2HtmlLabel3.Text = "Employé";
             // 
             // guna2HtmlLabel2
             // 
@@ -231,7 +231,7 @@
             guna2HtmlLabel2.Name = "guna2HtmlLabel2";
             guna2HtmlLabel2.Size = new Size(280, 19);
             guna2HtmlLabel2.TabIndex = 136;
-            guna2HtmlLabel2.Text = "les Paiments de Formation Par un Enseignant";
+            guna2HtmlLabel2.Text = "Paiements de formation d’un employé";
             // 
             // guna2HtmlLabel1
             // 

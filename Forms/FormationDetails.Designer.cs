@@ -248,7 +248,7 @@
             guna2HtmlLabel4.Name = "guna2HtmlLabel4";
             guna2HtmlLabel4.Size = new Size(77, 19);
             guna2HtmlLabel4.TabIndex = 33;
-            guna2HtmlLabel4.Text = "Enseignent : ";
+            guna2HtmlLabel4.Text = "Employé : ";
             // 
             // guna2HtmlLabel3
             // 

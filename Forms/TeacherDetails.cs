@@ -161,10 +161,10 @@ namespace El_Amel_Center_Formation.Forms
                     return;
                 }
 
-                // 2️⃣ Vérifie si l'ID de l'enseignant est valide
+                // 2️⃣ Vérifie si l'ID de l'employé est valide
                 if (_teacher == null || _teacher.Id == 0)
                 {
-                    MessageBox.Show("L'enseignant n'a pas d'ID valide !");
+                    MessageBox.Show("L'employé n'a pas d'ID valide !");
                     return;
                 }
 
@@ -224,7 +224,7 @@ namespace El_Amel_Center_Formation.Forms
 
           
             string path = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Desktop),
-                                       $"CarteEnseignant_{teacher.Id}.pdf");
+                                       $"CarteEmploye_{teacher.Id}.pdf");
 
             byte[] logoBytes;
             using (var ms = new MemoryStream())
@@ -234,7 +234,7 @@ namespace El_Amel_Center_Formation.Forms
                 logoBytes = ms.ToArray();
             }
 
-            _teacherService.GenererCarteEnseignantPdf_Styled(teacher, path, logoBytes);
+            IdentificationCardPdfGenerator.GenerateEmployeeCard(teacher, path, logoBytes);
 
             System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo
             {

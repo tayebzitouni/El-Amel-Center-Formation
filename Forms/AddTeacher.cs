@@ -86,8 +86,8 @@ namespace El_Amel_Center_Formation.Forms
 
                     // Generate barcode
                     var barcodeBitmap = BarcodeHelper.GenerateStudentBarcode(uid);
-                    Directory.CreateDirectory("EnseignantBarcodes");
-                    barcodePath = Path.Combine("EnseignantBarcodes", $"{uid}.png");
+                    Directory.CreateDirectory("EmployeBarcodes");
+                    barcodePath = Path.Combine("EmployeBarcodes", $"{uid}.png");
                     barcodeBitmap.Save(barcodePath, System.Drawing.Imaging.ImageFormat.Png);
 
                     registrationDate = DateTime.Now;
@@ -97,7 +97,7 @@ namespace El_Amel_Center_Formation.Forms
                     existingTeacher = await _TeacherService.GetByIdAsync(_TeacherId.Value);
                     if (existingTeacher == null)
                     {
-                        MessageBox.Show("Enseignant introuvable.", "Erreur", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        MessageBox.Show("Employé introuvable.", "Erreur", MessageBoxButtons.OK, MessageBoxIcon.Error);
                         return;
                     }
 
@@ -136,7 +136,7 @@ namespace El_Amel_Center_Formation.Forms
                 else // Update
                 {
                     await _TeacherService.UpdateAsync(_TeacherId.Value, dto);
-                    MessageBox.Show("✅ Les informations de l'Enseignant ont été mises à jour avec succès", "Succès", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    MessageBox.Show("✅ Les informations de l'employé ont été mises à jour avec succès", "Succès", MessageBoxButtons.OK, MessageBoxIcon.Information);
                     this.Close();
                 }
             }

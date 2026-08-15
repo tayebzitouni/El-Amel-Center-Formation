@@ -264,7 +264,7 @@ namespace El_Amel_Center_Formation.Forms
 
                 // 2️⃣ Total missing amount
                 decimal totalMissing = teacherMonths.Sum(t => t.Missing);
-                guna2HtmlLabel5.Text = $"Il y a {teacherMonths.Count()} retard(es) d'enseignants avec somme totale {totalMissing} DZD";
+                guna2HtmlLabel5.Text = $"Il y a {teacherMonths.Count()} retard(s) d'employés pour une somme totale de {totalMissing} DZD";
 
                 // 3️⃣ Clear grid
                 guna2DataGridView5.Rows.Clear();
@@ -331,7 +331,7 @@ namespace El_Amel_Center_Formation.Forms
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Une erreur est survenue lors du chargement des enseignants :\n{ex.Message}",
+                MessageBox.Show($"Une erreur est survenue lors du chargement des employés :\n{ex.Message}",
                     "Erreur", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
 
@@ -375,7 +375,7 @@ namespace El_Amel_Center_Formation.Forms
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Une erreur est survenue lors du chargement des enseignants :\n{ex.Message}",
+                MessageBox.Show($"Une erreur est survenue lors du chargement des employés :\n{ex.Message}",
                     "Erreur", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
 
@@ -417,7 +417,7 @@ namespace El_Amel_Center_Formation.Forms
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Une erreur est survenue lors du chargement des enseignants :\n{ex.Message}",
+                MessageBox.Show($"Une erreur est survenue lors du chargement des employés :\n{ex.Message}",
                     "Erreur", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
 

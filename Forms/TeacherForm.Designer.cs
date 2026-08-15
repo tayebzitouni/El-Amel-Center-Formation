@@ -126,7 +126,7 @@
             guna2HtmlLabel3.Name = "guna2HtmlLabel3";
             guna2HtmlLabel3.Size = new Size(180, 23);
             guna2HtmlLabel3.TabIndex = 36;
-            guna2HtmlLabel3.Text = "Enseignants Information";
+            guna2HtmlLabel3.Text = "Informations sur les employés";
             // 
             // guna2TextBox1
             // 
@@ -147,7 +147,7 @@
             guna2TextBox1.Location = new Point(638, 135);
             guna2TextBox1.Name = "guna2TextBox1";
             guna2TextBox1.PlaceholderForeColor = Color.DarkGray;
-            guna2TextBox1.PlaceholderText = "Rechercher un Enseignants...";
+            guna2TextBox1.PlaceholderText = "Rechercher un employé...";
             guna2TextBox1.SelectedText = "";
             guna2TextBox1.ShadowDecoration.CustomizableEdges = customizableEdges6;
             guna2TextBox1.Size = new Size(394, 35);
@@ -172,7 +172,7 @@
             guna2Button1.ShadowDecoration.CustomizableEdges = customizableEdges8;
             guna2Button1.Size = new Size(177, 35);
             guna2Button1.TabIndex = 33;
-            guna2Button1.Text = " Ajouter Enseignants";
+            guna2Button1.Text = " Ajouter un employé";
             guna2Button1.Click += guna2Button1_Click;
             // 
             // guna2DataGridView2
@@ -251,7 +251,7 @@
             guna2HtmlLabel2.Name = "guna2HtmlLabel2";
             guna2HtmlLabel2.Size = new Size(147, 22);
             guna2HtmlLabel2.TabIndex = 31;
-            guna2HtmlLabel2.Text = "Accueil / Enseignants";
+            guna2HtmlLabel2.Text = "Accueil / Employés";
             // 
             // guna2HtmlLabel1
             // 
@@ -261,7 +261,7 @@
             guna2HtmlLabel1.Name = "guna2HtmlLabel1";
             guna2HtmlLabel1.Size = new Size(233, 34);
             guna2HtmlLabel1.TabIndex = 30;
-            guna2HtmlLabel1.Text = "Liste des Enseignants";
+            guna2HtmlLabel1.Text = "Liste des employés";
             // 
             // guna2PictureBox5
             // 

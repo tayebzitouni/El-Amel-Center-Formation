@@ -49,14 +49,14 @@ namespace El_Amel_Center_Formation.user_controls
             {
                 guna2HtmlLabel4.Text = "Formation inconnue";
                 guna2HtmlLabel2.Text = "Créée le : N/A";
-                guna2HtmlLabel1.Text = "Enseignant inconnu";
+                guna2HtmlLabel1.Text = "Employé inconnu";
                 guna2HtmlLabel3.Text = "0 Enfants";
                 return;
             }
 
             guna2HtmlLabel4.Text = frm.Name ?? "Classe sans nom";
             guna2HtmlLabel2.Text = $"Créée le : {frm.CratedDate:dd/MM/yyyy}";
-            guna2HtmlLabel1.Text = frm.teacher?.FullName ?? "Aucun enseignant assigné";
+            guna2HtmlLabel1.Text = frm.teacher?.FullName ?? "Aucun employé assigné";
             guna2HtmlLabel3.Text = $"{(frm.Inscriptions?.Count() ?? 0)} Enfants";
 
 

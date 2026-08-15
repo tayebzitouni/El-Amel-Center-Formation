@@ -541,7 +541,7 @@
             guna2ComboBox2.Font = new Font("Segoe UI", 10F);
             guna2ComboBox2.ForeColor = Color.FromArgb(68, 88, 112);
             guna2ComboBox2.ItemHeight = 30;
-            guna2ComboBox2.Items.AddRange(new object[] { "A+", "", "", "A−", "", "", "B+", "", "", "B−", "", "", "AB+", "", "", "AB−", "", "", "O+", "", "", "O−" });
+            guna2ComboBox2.Items.AddRange(new object[] { "A+", "A−", "B+", "B−", "AB+", "AB−", "O+", "O−" });
             guna2ComboBox2.Location = new Point(340, 241);
             guna2ComboBox2.Name = "guna2ComboBox2";
             guna2ComboBox2.ShadowDecoration.CustomizableEdges = customizableEdges29;

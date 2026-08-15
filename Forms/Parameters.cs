@@ -178,7 +178,7 @@ namespace El_Amel_Center_Formation
                             var teacher = await _UserService.GetByIdAsync(uid);
 
                             string path = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Desktop),
-                                                       $"CarteEnseignant_{teacher.id}.pdf");
+                                                       $"CarteEmploye_{teacher.id}.pdf");
 
                          
                             byte[] logoBytes;

@@ -94,7 +94,7 @@ namespace El_Amel_Center_Formation.Forms
             catch (Exception ex)
             {
                 MessageBox.Show(
-                    $"Une erreur s'est produite lors du chargement des enseignants :\n{ex.Message}",
+                    $"Une erreur s'est produite lors du chargement des employés :\n{ex.Message}",
                     "Erreur",
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Error
@@ -151,14 +151,14 @@ namespace El_Amel_Center_Formation.Forms
                             }
                             else
                             {
-                                MessageBox.Show("enseignant non trouvé.", "Erreur", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                                MessageBox.Show("Employé non trouvé.", "Erreur", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                             }
 
                         }
                         else if (e.ColumnIndex == guna2DataGridView2.Columns["Column11"].Index)
                         {
                             var confirm = MessageBox.Show(
-                                "Êtes-vous sûr de vouloir supprimer cet enseignant ?",
+                                "Êtes-vous sûr de vouloir supprimer cet employé ?",
                                 "Confirmation de suppression",
                                 MessageBoxButtons.YesNo,
                                 MessageBoxIcon.Question
@@ -169,7 +169,7 @@ namespace El_Amel_Center_Formation.Forms
                                 try
                                 {
                                     await _teacherService.DeleteAsync(uid);
-                                    MessageBox.Show("🗑️ L'enseignant a été supprimé avec succès.", "Succès", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                                    MessageBox.Show("🗑️ L'employé a été supprimé avec succès.", "Succès", MessageBoxButtons.OK, MessageBoxIcon.Information);
 
                                     await LoadTeachersAsync();
                                 }
@@ -184,7 +184,7 @@ namespace El_Amel_Center_Formation.Forms
                     }
                     else
                     {
-                        MessageBox.Show("Enseignant non trouvé.", "Erreur", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                        MessageBox.Show("Employé non trouvé.", "Erreur", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                     }
                 }
                 catch (Exception ex)

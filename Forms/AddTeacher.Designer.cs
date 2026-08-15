@@ -139,7 +139,7 @@
             guna2Button1.ShadowDecoration.CustomizableEdges = customizableEdges6;
             guna2Button1.Size = new Size(156, 36);
             guna2Button1.TabIndex = 43;
-            guna2Button1.Text = " Ajouter Enseignant";
+            guna2Button1.Text = " Ajouter un employé";
             guna2Button1.Click += guna2Button1_Click;
             // 
             // guna2HtmlLabel11
@@ -270,7 +270,7 @@
             guna2HtmlLabel2.Name = "guna2HtmlLabel2";
             guna2HtmlLabel2.Size = new Size(205, 19);
             guna2HtmlLabel2.TabIndex = 30;
-            guna2HtmlLabel2.Text = "Enseignants / Ajouter Enseignant";
+            guna2HtmlLabel2.Text = "Employés / Ajouter un employé";
             // 
             // guna2HtmlLabel1
             // 
@@ -281,7 +281,7 @@
             guna2HtmlLabel1.Name = "guna2HtmlLabel1";
             guna2HtmlLabel1.Size = new Size(210, 34);
             guna2HtmlLabel1.TabIndex = 29;
-            guna2HtmlLabel1.Text = "Ajouter Enseignant";
+            guna2HtmlLabel1.Text = "Ajouter un employé";
             // 
             // guna2TextBox2
             // 

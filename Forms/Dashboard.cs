@@ -175,7 +175,7 @@ namespace El_Amel_Center_Formation.Forms
         private void guna2Button1_Click(object sender, EventArgs e)
         {
             Helpers.FormLoader.LoadFormInPanel(guna2Panel4, new TeacherForm(_teacherService, _teacherPaymentService));
-            label2.Text = "Enseignants";
+            label2.Text = "Employés";
         }
 
         private void guna2Button6_Click(object sender, EventArgs e)

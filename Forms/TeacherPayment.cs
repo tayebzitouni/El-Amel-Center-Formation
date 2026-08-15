@@ -59,7 +59,7 @@ namespace El_Amel_Center_Formation.Forms
             {
                 if (!(guna2ComboBox1.SelectedValue is int teacherId))
                 {
-                    MessageBox.Show("⚠️ Veuillez sélectionner l’enseignant d’abord.", "Erreur",
+                    MessageBox.Show("⚠️ Veuillez sélectionner l’employé d’abord.", "Erreur",
                         MessageBoxButtons.OK, MessageBoxIcon.Warning);
                     return;
                 }
@@ -87,13 +87,13 @@ namespace El_Amel_Center_Formation.Forms
                     return;
                 }
 
-                MessageBox.Show("✅ Le paiement de l’enseignant a été ajouté avec succès.",
+                MessageBox.Show("✅ Le paiement de l’employé a été ajouté avec succès.",
                     "Succès", MessageBoxButtons.OK, MessageBoxIcon.Information);
 
                 string teacherName = createdPayment.TeacherName;
                 string receiptPath = Path.Combine(
                     Environment.GetFolderPath(Environment.SpecialFolder.Desktop),
-                    $"Reçu_Enseignant_{teacherName}_{DateTime.Now:yyyyMMddHHmmss}.pdf"
+                    $"Reçu_Employe_{teacherName}_{DateTime.Now:yyyyMMddHHmmss}.pdf"
                 );
 
                 // 1️⃣ Générer le PDF
@@ -192,8 +192,8 @@ namespace El_Amel_Center_Formation.Forms
                                     });
                                 }
 
-                                AddInfoRow("Nom enseignant :", teacherName);
-                                AddInfoRow("ID enseignant :", payment.TeacherId.ToString());
+                                AddInfoRow("Nom de l’employé :", teacherName);
+                                AddInfoRow("ID de l’employé :", payment.TeacherId.ToString());
                                 AddInfoRow("Montant payé :", $"{payment.Amount:N2} DA");
 
                                 AddInfoRow("Mode de paiement :", payment.Method ?? "-");
@@ -319,9 +319,9 @@ namespace El_Amel_Center_Formation.Forms
 
         private async void guna2ComboBox2_SelectedIndexChanged(object sender, EventArgs e)
         {
-            if (guna2ComboBox1.SelectedValue is int enseignantid)
+            if (guna2ComboBox1.SelectedValue is int employeId)
 
-            guna2NumericUpDown1.Value =       await TeacherCalcautePayment(guna2ComboBox2.SelectedItem.ToString(), enseignantid);
+            guna2NumericUpDown1.Value =       await TeacherCalcautePayment(guna2ComboBox2.SelectedItem.ToString(), employeId);
         }
     }
 }

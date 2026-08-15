@@ -1142,7 +1142,7 @@
             guna2TextBox1.Location = new Point(395, 13);
             guna2TextBox1.Name = "guna2TextBox1";
             guna2TextBox1.PlaceholderForeColor = Color.DarkGray;
-            guna2TextBox1.PlaceholderText = "Rechercher un Enseignant...";
+            guna2TextBox1.PlaceholderText = "Rechercher un employé...";
             guna2TextBox1.SelectedText = "";
             guna2TextBox1.ShadowDecoration.CustomizableEdges = customizableEdges39;
             guna2TextBox1.Size = new Size(425, 37);

@@ -40,13 +40,13 @@ namespace El_Amel_Center_Formation.Helpers
                 }
                 else
                 {
-                    guna2ComboBox1.Items.Add("⚠️ Aucun enseignant trouvé");
+                    guna2ComboBox1.Items.Add("⚠️ Aucun employé trouvé");
                     guna2ComboBox1.SelectedIndex = 0;
                 }
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Erreur lors du chargement des enseignants:\n{ex.Message}",
+                MessageBox.Show($"Erreur lors du chargement des employés :\n{ex.Message}",
                     "Erreur", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
@@ -99,13 +99,13 @@ namespace El_Amel_Center_Formation.Helpers
                 }
                 else
                 {
-                    guna2ComboBox1.Items.Add("⚠️ Aucun enseignant trouvé");
+                    guna2ComboBox1.Items.Add("⚠️ Aucun employé trouvé");
                     guna2ComboBox1.SelectedIndex = 0;
                 }
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Erreur lors du chargement des enseignants:\n{ex.Message}",
+                MessageBox.Show($"Erreur lors du chargement des employés :\n{ex.Message}",
                     "Erreur", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }

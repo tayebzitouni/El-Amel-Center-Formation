@@ -283,7 +283,7 @@
             label6.Name = "label6";
             label6.Size = new Size(166, 19);
             label6.TabIndex = 1;
-            label6.Text = "Total des enseignants";
+            label6.Text = "Total des employés";
             // 
             // guna2Panel4
             // 
@@ -764,7 +764,7 @@
             // Column5
             // 
             Column5.AutoSizeMode = DataGridViewAutoSizeColumnMode.DisplayedCells;
-            Column5.HeaderText = "Enseignant";
+            Column5.HeaderText = "Employé";
             Column5.Name = "Column5";
             Column5.ReadOnly = true;
             Column5.Width = 98;

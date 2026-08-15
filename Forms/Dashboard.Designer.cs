@@ -310,7 +310,7 @@
             guna2Button1.ShadowDecoration.CustomizableEdges = customizableEdges16;
             guna2Button1.Size = new Size(266, 37);
             guna2Button1.TabIndex = 5;
-            guna2Button1.Text = "  Enseignants";
+            guna2Button1.Text = "  Employés";
             guna2Button1.TextAlign = HorizontalAlignment.Left;
             guna2Button1.Click += guna2Button1_Click;
             // 

@@ -454,7 +454,7 @@
             label4.Name = "label4";
             label4.Size = new Size(202, 19);
             label4.TabIndex = 1;
-            label4.Text = "Total Salaires Enseignants";
+            label4.Text = "Total des salaires des employés";
             // 
             // guna2Panel3
             // 
@@ -971,7 +971,7 @@
             guna2TextBox2.Location = new Point(20, 68);
             guna2TextBox2.Name = "guna2TextBox2";
             guna2TextBox2.PlaceholderForeColor = Color.DarkGray;
-            guna2TextBox2.PlaceholderText = "Rechercher un Enseignant...";
+            guna2TextBox2.PlaceholderText = "Rechercher un employé...";
             guna2TextBox2.SelectedText = "";
             guna2TextBox2.ShadowDecoration.CustomizableEdges = customizableEdges36;
             guna2TextBox2.Size = new Size(375, 30);
@@ -1109,7 +1109,7 @@
             // dataGridViewTextBoxColumn4
             // 
             dataGridViewTextBoxColumn4.AutoSizeMode = DataGridViewAutoSizeColumnMode.DisplayedCells;
-            dataGridViewTextBoxColumn4.HeaderText = "Enseignant";
+            dataGridViewTextBoxColumn4.HeaderText = "Employé";
             dataGridViewTextBoxColumn4.Name = "dataGridViewTextBoxColumn4";
             dataGridViewTextBoxColumn4.ReadOnly = true;
             dataGridViewTextBoxColumn4.Width = 98;
@@ -1197,7 +1197,7 @@
             label10.Name = "label10";
             label10.Size = new Size(273, 25);
             label10.TabIndex = 2;
-            label10.Text = "Les Paiments Pour Enseignants";
+            label10.Text = "Les paiements des employés";
             // 
             // guna2Panel7
             // 
@@ -2026,7 +2026,7 @@
             // dataGridViewTextBoxColumn21
             // 
             dataGridViewTextBoxColumn21.AutoSizeMode = DataGridViewAutoSizeColumnMode.DisplayedCells;
-            dataGridViewTextBoxColumn21.HeaderText = "Enseignant";
+            dataGridViewTextBoxColumn21.HeaderText = "Employé";
             dataGridViewTextBoxColumn21.Name = "dataGridViewTextBoxColumn21";
             dataGridViewTextBoxColumn21.ReadOnly = true;
             dataGridViewTextBoxColumn21.Width = 98;
@@ -2072,7 +2072,7 @@
             label13.Name = "label13";
             label13.Size = new Size(346, 25);
             label13.TabIndex = 2;
-            label13.Text = "Total des Paiments Enseignants Retards";
+            label13.Text = "Total des paiements en retard des employés";
             // 
             // guna2Panel10
             // 

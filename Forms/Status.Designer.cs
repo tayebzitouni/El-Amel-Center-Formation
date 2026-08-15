@@ -599,7 +599,7 @@
             guna2HtmlLabel1.Name = "guna2HtmlLabel1";
             guna2HtmlLabel1.Size = new Size(205, 23);
             guna2HtmlLabel1.TabIndex = 1;
-            guna2HtmlLabel1.Text = "Scanner Enfant / Enseignant";
+            guna2HtmlLabel1.Text = "Scanner Enfant / Employé";
             // 
             // guna2TextBox1
             // 
