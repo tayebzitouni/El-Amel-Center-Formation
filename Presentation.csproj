@@ -22,6 +22,10 @@
 
   <ItemGroup>
     <Content Include="1000062973.ico" />
+    <Content Include="ElAmelSchool.db">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
     <Content Include="Helpers\Attendance.html">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>

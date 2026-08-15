@@ -25,6 +25,7 @@ namespace El_Amel_Center_Formation
         static void Main()
         {
             QuestPDF.Settings.License = LicenseType.Community;
+            EnsureDatabaseAvailable();
             var host = CreateHostBuilder().Build();
 
             using (var scope = host.Services.CreateScope())
@@ -116,7 +117,7 @@ namespace El_Amel_Center_Formation
                 {
                     // Database
                     services.AddDbContext<AppDbContext>(options =>
-                        options.UseSqlite("Data Source=ElAmelSchool.db"));
+                        options.UseSqlite($"Data Source={GetDatabasePath()}"));
 
                     // AutoMapper
                     services.AddAutoMapper(typeof(MappingProfile));
@@ -185,6 +186,27 @@ namespace El_Amel_Center_Formation
                     services.AddScoped<IUnifiedAttendanceService, UnifiedAttendanceService>();
                     
                 });
+        }
+
+        private static string GetDatabasePath()
+        {
+            var appDataFolder = Path.Combine(
+                Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
+                "El Amel Center Formation");
+
+            Directory.CreateDirectory(appDataFolder);
+            return Path.Combine(appDataFolder, "ElAmelSchool.db");
+        }
+
+        private static void EnsureDatabaseAvailable()
+        {
+            var databasePath = GetDatabasePath();
+            if (File.Exists(databasePath))
+                return;
+
+            var bundledDatabasePath = Path.Combine(AppContext.BaseDirectory, "ElAmelSchool.db");
+            if (File.Exists(bundledDatabasePath))
+                File.Copy(bundledDatabasePath, databasePath);
         }
     }
 }
