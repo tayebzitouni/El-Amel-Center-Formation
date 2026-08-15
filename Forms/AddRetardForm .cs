@@ -30,7 +30,7 @@ namespace El_Amel_Center_Formation.Forms
             };
             this.Controls.Add(webView);
 
-            await webView.EnsureCoreWebView2Async();
+            await WebView2Initializer.EnsureInitializedAsync(webView);
 
             string htmlPath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Helpers", "RetardModal.html");
             string uri = $"file:///{htmlPath.Replace("\\", "/")}";

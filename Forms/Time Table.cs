@@ -28,8 +28,8 @@ namespace El_Amel_Center_Formation.Forms
 
         private async void Time_Table_Load(object sender, EventArgs e)
         {
-            await webView21.EnsureCoreWebView2Async();
-            string htmlPath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"calendar.html");
+            await Helpers.WebView2Initializer.EnsureInitializedAsync(webView21);
+            string htmlPath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Helpers", "calendar.html");
             webView21.Source = new Uri(htmlPath);
         }
 

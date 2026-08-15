@@ -102,7 +102,7 @@ namespace El_Amel_Center_Formation.Forms
 
         private async void Status_Load(object sender, EventArgs e)
         {
-            await webView21.EnsureCoreWebView2Async();
+            await WebView2Initializer.EnsureInitializedAsync(webView21);
             string htmlPath1 = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Helpers", "Attendance.html");
             string uri1 = $"file:///{htmlPath1.Replace("\\", "/")}";
             webView21.CoreWebView2.Navigate(uri1);

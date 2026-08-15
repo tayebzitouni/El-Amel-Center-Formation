@@ -247,7 +247,7 @@ namespace El_Amel_Center_Formation.Forms
                 // -----------------------------
                 // 1️⃣ Initialize WebView21 (Calendar)
                 // -----------------------------
-                await webView21.EnsureCoreWebView2Async();
+                await WebView2Initializer.EnsureInitializedAsync(webView21);
 
                 var eventBridge = new EventBridge(_eventService);
                 webView21.CoreWebView2.AddHostObjectToScript("eventBridge", eventBridge);
@@ -271,7 +271,7 @@ namespace El_Amel_Center_Formation.Forms
                 // -----------------------------
                 // 2️⃣ Initialize WebView22 (Attendance)
                 // -----------------------------
-                await webView22.EnsureCoreWebView2Async();
+                await WebView2Initializer.EnsureInitializedAsync(webView22);
 
                 // Add all host objects BEFORE navigation
                 var formationBridge = new FormationBridge(_formationService, _studentService, _SeanceService);
