@@ -1,3 +1,4 @@
+using Application.Dtos;
 using QuestPDF.Fluent;
 using QuestPDF.Helpers;
 using QuestPDF.Infrastructure;
@@ -8,7 +9,7 @@ internal static class IdentificationCardPdfGenerator
 {
     private const string CenterName = "Disney Kids Crèche";
 
-    public static void GenerateStudentCard(Core.Models.Student student, string outputPath, byte[] logoBytes)
+    public static void GenerateStudentCard(StudentGetDto student, string outputPath, byte[] logoBytes)
     {
         QuestPDF.Settings.License = LicenseType.Community;
 
@@ -23,21 +24,21 @@ internal static class IdentificationCardPdfGenerator
             new[]
             {
                 ("Téléphone", student.Phone),
-                ("Adresse", student.address),
+                ("Adresse", student.Address),
                 ("Date naissance", student.BirthDate?.ToString("dd/MM/yyyy") ?? "—"),
                 ("Numéro", student.UId)
             },
             string.IsNullOrWhiteSpace(student.Zomra) ? null : $"Rhésus : {student.Zomra.Trim()}");
     }
 
-    public static void GenerateEmployeeCard(Core.Models.Teacher employee, string outputPath, byte[] logoBytes)
+    public static void GenerateEmployeeCard(TeacherGetDto employee, string outputPath, byte[] logoBytes)
     {
         QuestPDF.Settings.License = LicenseType.Community;
 
         GenerateCard(
             outputPath,
             logoBytes,
-            "Carte d’identification Employé",
+            "Carte d'identification Employé",
             employee.FullName,
             employee.PhotoPath,
             employee.BarcodePath,
